@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.angular/
+.env
+coverage/
+server/uploads/*
+!server/uploads/.gitkeep
+!server/uploads/resumes/
+!server/uploads/resumes/.gitkeep
+npm-debug.log*
