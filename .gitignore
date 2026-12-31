@@ -8,3 +8,4 @@ server/uploads/*
 !server/uploads/resumes/
 !server/uploads/resumes/.gitkeep
 npm-debug.log*
+logs/

@@ -56,3 +56,7 @@ All seeded accounts use `Password123`.
 - Students complete profiles, view eligible drives, apply, and track application rounds.
 - Placement officers create drives, view analytics, manage students, and publish announcements.
 - HR users create company drives, view candidates, and move applicants across rounds.
+
+## License
+
+[MIT](LICENSE)

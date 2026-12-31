@@ -1,5 +1,6 @@
 import { Component, OnInit, computed, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
+import { environment } from '../../../environments/environment';
 import { ApiService } from '../../core/services/api.service';
 import { AuthService } from '../../core/services/auth.service';
 
@@ -129,6 +130,6 @@ export class StudentProfileComponent implements OnInit {
     const file = input.files?.[0];
     if (!file) return;
 
-    this.api.uploadResume(file).subscribe(({ resumeUrl }) => this.resumeUrl.set(`http://localhost:5000${resumeUrl}`));
+    this.api.uploadResume(file).subscribe(({ resumeUrl }) => this.resumeUrl.set(`${environment.filesUrl}${resumeUrl}`));
   }
 }

@@ -1,4 +1,5 @@
 import { Component, OnInit, signal } from '@angular/core';
+import { environment } from '../../../environments/environment';
 import { ApiService } from '../../core/services/api.service';
 import { User } from '../../shared/models/domain.models';
 
@@ -31,7 +32,7 @@ import { User } from '../../shared/models/domain.models';
                 <td>{{ student.cgpa || '-' }}</td>
                 <td>
                   @if (student.resumeUrl) {
-                    <a [href]="'http://localhost:5000' + student.resumeUrl" target="_blank">View</a>
+                    <a [href]="filesUrl + student.resumeUrl" target="_blank">View</a>
                   } @else {
                     -
                   }
@@ -45,6 +46,7 @@ import { User } from '../../shared/models/domain.models';
   `,
 })
 export class AdminStudentsComponent implements OnInit {
+  readonly filesUrl = environment.filesUrl;
   readonly students = signal<User[]>([]);
 
   constructor(private readonly api: ApiService) {}
